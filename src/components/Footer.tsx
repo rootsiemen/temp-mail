@@ -27,9 +27,7 @@ const COLUMNS: { title: string; links: { href: string; label: string }[] }[] = [
   {
     title: "Our Sites",
     links: [
-      { href: "https://games.tempmaill.tech", label: "PlayZone — free online games" },
       { href: "https://frinjo.me", label: "Frinjo — web development" },
-      { href: "https://tarm.tech", label: "WebStore Dev — web development" },
     ],
   },
 ];
